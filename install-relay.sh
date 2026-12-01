@@ -20,8 +20,8 @@ set -euo pipefail
 # ---------------------------------------------------------------------------
 RELAY_BIN="pingless-relay-linux-amd64"
 RELAY_PATH="/usr/local/bin/pingless-relay"
-RELAY_USER="pingless-relay"
-RELAY_GROUP="pingless-relay"
+RELAY_USER="root"
+RELAY_GROUP="root"
 RELAY_DIR="/etc/pingless-relay"
 RELAY_SERVICE="/etc/systemd/system/pingless-relay.service"
 SYSCTL_CONF="/etc/sysctl.d/99-pingless-relay.conf"
@@ -115,6 +115,7 @@ SYSCTL_EOF
 
     # --- Persistent iptables + firewall ------------------------------------
     if command -v iptables-save >/dev/null 2>&1; then
+        mkdir -p /etc/iptables 2>/dev/null || true
         iptables -t nat -A POSTROUTING -o "$(ip -o -4 route show to default | awk '{print $5}')" -j MASQUERADE 2>/dev/null || true
         iptables -A FORWARD -i "${DEV_IF}" -j ACCEPT 2>/dev/null || true
         iptables -A FORWARD -o "${DEV_IF}" -j ACCEPT 2>/dev/null || true
