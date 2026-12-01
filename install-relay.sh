@@ -68,8 +68,8 @@ main() {
 
     # --- Resolve the latest release asset URL -------------------------------
     log "Resolving latest PingLess relay release..."
-    RELEASES_API="https://api.github.com/repos/${GITHUB_OWNER:-ShayanIdeh}/pingless-releases/releases/latest"
-    ASSET_URL="$(curl -sSL "${RELEASES_API}" | grep -o "https://github.com/${GITHUB_OWNER:-ShayanIdeh}/pingless-releases/releases/download/[^\" ]*${RELAY_BIN}[^\" ]*" | head -1)"
+    RELEASES_API="https://api.github.com/repos/${GITHUB_OWNER:-IronWall-Systems}/pingless-releases/releases/latest"
+    ASSET_URL="$(curl -sSL "${RELEASES_API}" | grep -o "https://github.com/${GITHUB_OWNER:-IronWall-Systems}/pingless-releases/releases/download/[^\" ]*${RELAY_BIN}[^\" ]*" | head -1)"
     if [ -z "${ASSET_URL}" ]; then
         err "Could not locate ${RELAY_BIN} in the latest GitHub release. Set GITHUB_OWNER env var if needed."
     fi
