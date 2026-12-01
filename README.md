@@ -1,9 +1,9 @@
 # PingLess Relay Server
 
-[![Latest Release](https://img.shields.io/github/v/release/ShayanIdeh/pingless-releases?label=Latest&color=0078d4)](https://github.com/ShayanIdeh/pingless-releases/releases/latest)
-[![Platform: Windows](https://img.shields.io/badge/Platform-Windows-0078d4?logo=windows)](https://github.com/ShayanIdeh/pingless-releases/releases/latest)
-[![Platform: Android](https://img.shields.io/badge/Platform-Android-a4c639?logo=android)](https://github.com/ShayanIdeh/pingless-releases/releases/latest)
-[![Platform: Linux](https://img.shields.io/badge/Platform-Linux-fcc624?logo=linux)](https://github.com/ShayanIdeh/pingless-releases/releases/latest)
+[![Latest Release](https://img.shields.io/github/v/release/IronWall-Systems/pingless-releases?label=Latest&color=0078d4)](https://github.com/IronWall-Systems/pingless-releases/releases/latest)
+[![Platform: Windows](https://img.shields.io/badge/Platform-Windows-0078d4?logo=windows)](https://github.com/IronWall-Systems/pingless-releases/releases/latest)
+[![Platform: Android](https://img.shields.io/badge/Platform-Android-a4c639?logo=android)](https://github.com/IronWall-Systems/pingless-releases/releases/latest)
+[![Platform: Linux](https://img.shields.io/badge/Platform-Linux-fcc624?logo=linux)](https://github.com/IronWall-Systems/pingless-releases/releases/latest)
 
 **English** | [**فارسی**](#فارسی) | [**Русский**](#русский)
 
@@ -15,13 +15,13 @@ PingLess is a commercial-grade, privacy-first routing platform for gaming and ev
 
 ### Download Client
 
-Get the PingLess client for your device from [GitHub Releases](https://github.com/ShayanIdeh/pingless-releases/releases/latest):
+Get the PingLess client for your device from [GitHub Releases](https://github.com/IronWall-Systems/pingless-releases/releases/latest):
 
 | Platform | Download |
 |----------|----------|
-| Windows | [pingless-client-windows-amd64.exe](https://github.com/ShayanIdeh/pingless-releases/releases/latest) |
-| Android | [pingless-client-android.apk](https://github.com/ShayanIdeh/pingless-releases/releases/latest) |
-| Linux | [pingless-client-linux-amd64](https://github.com/ShayanIdeh/pingless-releases/releases/latest) |
+| Windows | [pingless-client-windows-amd64.exe](https://github.com/IronWall-Systems/pingless-releases/releases/latest) |
+| Android | [pingless-client-android.apk](https://github.com/IronWall-Systems/pingless-releases/releases/latest) |
+| Linux | [pingless-client-linux-amd64](https://github.com/IronWall-Systems/pingless-releases/releases/latest) |
 
 ### Features
 
@@ -36,7 +36,7 @@ Get the PingLess client for your device from [GitHub Releases](https://github.co
 Deploy your own PingLess Relay node on any Debian/Ubuntu 64-bit VPS with a single command:
 
 ```bash
-curl -sSL https://raw.githubusercontent.com/ShayanIdeh/pingless-releases/main/install-relay.sh | sudo bash
+curl -sSL https://raw.githubusercontent.com/IronWall-Systems/pingless-releases/main/install-relay.sh | sudo bash
 ```
 
 This one-liner installs the relay binary, configures kernel tuning, firewall rules, and starts the service with automatic restart.
@@ -49,13 +49,13 @@ This one-liner installs the relay binary, configures kernel tuning, firewall rul
 
 ### دانلود کلاینت
 
- کلاینت پینگ‌لس را برای دستگاه خود از [تاریخچه انتشار گیت‌هاب](https://github.com/ShayanIdeh/pingless-releases/releases/latest) دریافت کنید:
+ کلاینت پینگ‌لس را برای دستگاه خود از [تاریخچه انتشار گیت‌هاب](https://github.com/IronWall-Systems/pingless-releases/releases/latest) دریافت کنید:
 
 | پلتفرم | دانلود |
 |--------|--------|
-| ویندوز | [pingless-client-windows-amd64.exe](https://github.com/ShayanIdeh/pingless-releases/releases/latest) |
-| اندروید | [pingless-client-android.apk](https://github.com/ShayanIdeh/pingless-releases/releases/latest) |
-| لینوکس | [pingless-client-linux-amd64](https://github.com/ShayanIdeh/pingless-releases/releases/latest) |
+| ویندوز | [pingless-client-windows-amd64.exe](https://github.com/IronWall-Systems/pingless-releases/releases/latest) |
+| اندروید | [pingless-client-android.apk](https://github.com/IronWall-Systems/pingless-releases/releases/latest) |
+| لینوکس | [pingless-client-linux-amd64](https://github.com/IronWall-Systems/pingless-releases/releases/latest) |
 
 ### ویژگی‌ها
 
@@ -70,7 +70,7 @@ This one-liner installs the relay binary, configures kernel tuning, firewall rul
 گره رله پینگ‌لس خود را بر هر VPS ۶۴ بیتی دبیان/اوبونتو با یک دستور استقرار دهید:
 
 ```bash
-curl -sSL https://raw.githubusercontent.com/ShayanIdeh/pingless-releases/main/install-relay.sh | sudo bash
+curl -sSL https://raw.githubusercontent.com/IronWall-Systems/pingless-releases/main/install-relay.sh | sudo bash
 ```
 
 این خط واحد داینری رله را نصب، تنظیم هسته، قوانین فایروال را پیکربندی و خدمت را با بازسازی خودکار اجرا می‌کند.
@@ -83,13 +83,13 @@ PingLess — это коммерческая платформа маршрути
 
 ### Скачать клиент
 
-Получите клиент PingLess для вашего устройства из [GitHub Releases](https://github.com/ShayanIdeh/pingless-releases/releases/latest):
+Получите клиент PingLess для вашего устройства из [GitHub Releases](https://github.com/IronWall-Systems/pingless-releases/releases/latest):
 
 | Платформа | Скачать |
 |-----------|---------|
-| Windows | [pingless-client-windows-amd64.exe](https://github.com/ShayanIdeh/pingless-releases/releases/latest) |
-| Android | [pingless-client-android.apk](https://github.com/ShayanIdeh/pingless-releases/releases/latest) |
-| Linux | [pingless-client-linux-amd64](https://github.com/ShayanIdeh/pingless-releases/releases/latest) |
+| Windows | [pingless-client-windows-amd64.exe](https://github.com/IronWall-Systems/pingless-releases/releases/latest) |
+| Android | [pingless-client-android.apk](https://github.com/IronWall-Systems/pingless-releases/releases/latest) |
+| Linux | [pingless-client-linux-amd64](https://github.com/IronWall-Systems/pingless-releases/releases/latest) |
 
 ### Возможности
 
@@ -104,7 +104,8 @@ PingLess — это коммерческая платформа маршрути
 Разверните свой узел PingLess Relay на любом VPS Debian/Ubuntu 64-bit одной командой:
 
 ```bash
-curl -sSL https://raw.githubusercontent.com/ShayanIdeh/pingless-releases/main/install-relay.sh | sudo bash
+curl -sSL https://raw.githubusercontent.com/IronWall-Systems/pingless-releases/main/install-relay.sh | sudo bash
 ```
 
 Одна строка устанавливает бинарник реле, настраивает параметры ядра, правила брандмауэра и запускает службу с автоматическим перезапуском.
+
